@@ -110,7 +110,7 @@ Reason: ...
                 missing = [kw for kw in jd_keywords if kw not in resume_keywords][:10]
 
                 # ------------------ Results ------------------
-                st.subheader("📌 Gemini Feedback")
+                st.subheader("📌Feedback")
                 st.markdown(feedback)
 
                 st.subheader("📊 Resume Score")
@@ -143,7 +143,6 @@ Reason: ...
 st.markdown("---")
 st.markdown(
     "<div style='text-align:center;'>"
-    "<b>🚀 InnoVista x PAFLA x Systems Limited – Agentic AI Hackathon 2025</b><br>"
     "Developed by <b>Zohaib</b>"
     "</div>",
     unsafe_allow_html=True
